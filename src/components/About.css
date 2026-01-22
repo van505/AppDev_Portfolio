@@ -1,0 +1,142 @@
+.about {
+  padding: 6rem 2rem;
+  background-color: inherit;
+}
+
+.about.light {
+  background-color: var(--bg-light);
+  color: var(--text-light);
+}
+
+.about.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: center;
+  color: var(--primary-color);
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  border-radius: 2px;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.about-content p {
+  text-align: justify;
+  opacity: 0.85;
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.highlight-card {
+  padding: 2rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.about.light .highlight-card {
+  background-color: #f9fafb;
+  border: 1px solid var(--border-light);
+}
+
+.about.dark .highlight-card {
+  background-color: #1f2937;
+  border: 1px solid var(--border-dark);
+}
+
+.highlight-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary-color);
+}
+
+.about.dark .highlight-card:hover {
+  background-color: #374151;
+}
+
+.highlight-card h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.highlight-card p {
+  opacity: 0.8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 4rem 1.5rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .about-content {
+    font-size: 0.95rem;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about {
+    padding: 3rem 1rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .about-content {
+    font-size: 0.9rem;
+    text-align: left;
+  }
+
+  .highlight-card {
+    padding: 1.5rem;
+  }
+
+  .highlight-card h3 {
+    font-size: 1.1rem;
+  }
+}
