@@ -84,7 +84,11 @@ function Projects({ isDark }) {
     <motion.div
       className={`project-card ${project.featured ? 'featured' : ''}`}
       variants={itemVariants}
-      whileHover={{ y: -10 }}
+      whileHover={{ 
+        y: -12,
+        scale: 1.02
+      }}
+      transition={{ duration: 0.3 }}
     >
       <div className="project-header">
         <h3>{project.title}</h3>

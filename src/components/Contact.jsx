@@ -77,6 +77,8 @@ function Contact({ isDark }) {
           <motion.div
             className="contact-form-container"
             variants={itemVariants}
+            whileHover={{ scale: 1.01 }}
+            transition={{ duration: 0.3 }}
           >
             <h3>Send Me a Message</h3>
             {submitted && (
@@ -156,7 +158,7 @@ function Contact({ isDark }) {
               </div>
               <h4>Email</h4>
               <p>
-                <a href="mailto:contact@example.com">contact@example.com</a>
+                <a href="mailto:contact@example.com">balbuenadexter2@gmail.com</a>
               </p>
             </motion.div>
 
