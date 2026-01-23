@@ -88,12 +88,26 @@ function Skills({ isDark }) {
                     <motion.div
                       key={skillIndex}
                       className="skill-item"
-                      whileHover={{ scale: 1.05 }}
+                      whileHover={{ 
+                        scale: 1.08,
+                        y: -8,
+                      }}
                       whileTap={{ scale: 0.95 }}
+                      initial={{ opacity: 0, y: 20 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.5, delay: skillIndex * 0.1 }}
                     >
-                      <div className="skill-icon">
+                      <motion.div 
+                        className="skill-icon"
+                        whileHover={{
+                          rotate: 360,
+                          boxShadow: "0 0 25px rgba(99, 102, 241, 0.6)"
+                        }}
+                        transition={{ duration: 0.6 }}
+                      >
                         <IconComponent />
-                      </div>
+                      </motion.div>
                       <div className="skill-info">
                         <h4>{skill.name}</h4>
                         <div className="skill-bar">

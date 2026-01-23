@@ -77,6 +77,8 @@ function Contact({ isDark }) {
           <motion.div
             className="contact-form-container"
             variants={itemVariants}
+            whileHover={{ scale: 1.01 }}
+            transition={{ duration: 0.3 }}
           >
             <h3>Send Me a Message</h3>
             {submitted && (

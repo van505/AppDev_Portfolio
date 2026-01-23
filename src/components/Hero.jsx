@@ -44,13 +44,23 @@ function Hero({ isDark }) {
               alt="Van Dexter Balbuena"
               className="hero-profile-img"
               variants={itemVariants}
+              whileHover={{
+                scale: 1.05,
+                boxShadow: "0 0 60px rgba(99, 102, 241, 0.8)"
+              }}
+              transition={{ duration: 0.3 }}
             />
-            <motion.h1 variants={itemVariants} className="hero-title">
+            <motion.h1 variants={itemVariants} className="hero-title"
+              whileHover={{ scale: 1.05 }}
+            >
               Van Dexter Balbuena
             </motion.h1>
           </div>
 
-          <motion.p variants={itemVariants} className="hero-subtitle">
+          <motion.p variants={itemVariants} className="hero-subtitle"
+            animate={{ backgroundPosition: ["0% 0%", "100% 100%", "0% 0%"] }}
+            transition={{ duration: 3, repeat: Infinity }}
+          >
             Full Stack Developer
           </motion.p>
 

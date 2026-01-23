@@ -41,8 +41,8 @@ function About({ isDark }) {
           className="about-content"
         >
           <p>
-            Hello! I'm <strong>Van Dexter Balbuena</strong>, a passionate Full Stack Developer 
-            with a dedication to building responsive, user-friendly web applications. With expertise 
+            Hello! I'm <strong>Van Dexter Balbuena</strong>, 21 years old, living in Butuan City, Philippines. 
+            I'm a passionate Full Stack Developer with a dedication to building responsive, user-friendly web applications. With expertise 
             in both frontend and backend technologies, I create seamless digital experiences that 
             combine functionality with elegant design.
           </p>
@@ -70,15 +70,24 @@ function About({ isDark }) {
           viewport={{ once: true, amount: 0.3 }}
           className="about-highlights"
         >
-          <motion.div variants={itemVariants} className="highlight-card">
+          <motion.div variants={itemVariants} className="highlight-card"
+            whileHover={{ y: -8, scale: 1.02 }}
+            transition={{ duration: 0.3 }}
+          >
             <h3>Clean Code</h3>
             <p>Writing readable, maintainable code following industry standards and best practices</p>
           </motion.div>
-          <motion.div variants={itemVariants} className="highlight-card">
+          <motion.div variants={itemVariants} className="highlight-card"
+            whileHover={{ y: -8, scale: 1.02 }}
+            transition={{ duration: 0.3 }}
+          >
             <h3>Responsive Design</h3>
             <p>Creating beautiful interfaces that work seamlessly across all devices and screen sizes</p>
           </motion.div>
-          <motion.div variants={itemVariants} className="highlight-card">
+          <motion.div variants={itemVariants} className="highlight-card"
+            whileHover={{ y: -8, scale: 1.02 }}
+            transition={{ duration: 0.3 }}
+          >
             <h3>Performance</h3>
             <p>Optimizing applications for speed and efficiency to deliver excellent user experiences</p>
           </motion.div>
