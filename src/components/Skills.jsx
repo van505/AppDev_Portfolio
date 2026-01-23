@@ -105,7 +105,7 @@ function Skills({ isDark }) {
                             transition={{ duration: 1, delay: skillIndex * 0.1 }}
                           />
                         </div>
-                        <span className="skill-level">{skill.level}%</span>
+                        <span className="skill-level"></span>
                       </div>
                     </motion.div>
                   );

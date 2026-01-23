@@ -156,7 +156,7 @@ function Contact({ isDark }) {
               </div>
               <h4>Email</h4>
               <p>
-                <a href="mailto:contact@example.com">contact@example.com</a>
+                <a href="mailto:contact@example.com">balbuenadexter2@gmail.com</a>
               </p>
             </motion.div>
 

@@ -38,16 +38,24 @@ function Hero({ isDark }) {
           initial="hidden"
           animate="visible"
         >
-          <motion.h1 variants={itemVariants} className="hero-title">
-            Van Dexter Balbuena
-          </motion.h1>
+          <div className="hero-name-section">
+            <motion.img
+              src="/public/me.jpg"
+              alt="Van Dexter Balbuena"
+              className="hero-profile-img"
+              variants={itemVariants}
+            />
+            <motion.h1 variants={itemVariants} className="hero-title">
+              Van Dexter Balbuena
+            </motion.h1>
+          </div>
 
           <motion.p variants={itemVariants} className="hero-subtitle">
             Full Stack Developer
           </motion.p>
 
           <motion.p variants={itemVariants} className="hero-tagline">
-            Crafting responsive web applications with clean code, modern technologies, and user-centric design
+            I’m a full-stack developer who enjoys transforming complex problems into elegant, responsive web applications through clean code, modern tools, and a strong focus on user experience.
           </motion.p>
 
           <motion.div
